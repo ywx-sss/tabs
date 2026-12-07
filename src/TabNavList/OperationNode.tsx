@@ -236,7 +236,7 @@ const OperationNode = React.forwardRef<HTMLDivElement, OperationNodeProps>((prop
         aria-haspopup="listbox"
         aria-controls={popupId}
         id={`${id}-more`}
-        aria-expanded={mergedOpen}
+        aria-expanded={tabs.length ? mergedOpen : false}
         onKeyDown={onKeyDown}
       >
         {moreIcon}
